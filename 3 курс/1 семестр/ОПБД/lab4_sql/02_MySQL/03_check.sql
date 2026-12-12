@@ -1,0 +1,16 @@
+USE lab4_mysql;
+SELECT VERSION(), CURRENT_USER(), CURRENT_ROLE(), DATABASE();
+SHOW TABLES;
+SHOW CREATE TABLE job;
+SHOW CREATE TABLE person;
+SHOW CREATE TABLE phone;
+
+SELECT 'job' AS table_name, COUNT(*) AS row_count FROM job
+UNION ALL
+SELECT 'person', COUNT(*) FROM person
+UNION ALL
+SELECT 'phone', COUNT(*) FROM phone;
+
+SELECT * FROM job;
+SELECT * FROM person;
+SELECT * FROM phone;
